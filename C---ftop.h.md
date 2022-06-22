@@ -5,37 +5,37 @@ This header defines functions that operate on devices.
 |  Content                                                                  |
 | ------------------------------------------------------------------------- |
 | [**TXT functions**](#txt-functions)                                       |
-| [      ftop_can_set_bitrate](#void-ftopcansetbitratevoid-device-int-speed)|
-| [      ftop_get_finfo](#int-ftopgetfinfovoid-device-ftfaults-finfo)       |
-| [      ftop_get_values](#int-ftopgetvaluesvoid-device-int-valuesftmaxinputs--ftmaxcounters)|
-| [      ftop_power_down](#void-ftoppowerdownvoid-device)                   |
-| [      ftop_reset](#void-ftopresetvoid-device)                            |
-| [      ftop_set_terminator](#void-ftopsetterminatorvoid-device-int-mode)  |
-| [      ftop_set_uid](#void-ftopsetuidvoid-device-uint32t-uid)             |
-| [      ftop_update_config](#void-ftopupdateconfigvoid-device)             |
-| [      ftop_wait_event](#int-ftopwaiteventvoid-device-uint32t-emask)      |
+| [      ftop_can_set_bitrate](#void-ftop_can_set_bitratevoid-device-int-speed)|
+| [      ftop_get_finfo](#int-ftop_get_finfovoid-device-ft_faults-finfo)       |
+| [      ftop_get_values](#int-ftop_get_valuesvoid-device-int-valuesft_max_inputs--ft_max_counters)|
+| [      ftop_power_down](#void-ftop_power_downvoid-device)                   |
+| [      ftop_reset](#void-ftop_resetvoid-device)                            |
+| [      ftop_set_terminator](#void-ftop_set_terminatorvoid-device-int-mode)  |
+| [      ftop_set_uid](#void-ftop_set_uidvoid-device-uint32_t-uid)             |
+| [      ftop_update_config](#void-ftop_update_configvoid-device)             |
+| [      ftop_wait_event](#int-ftop_wait_eventvoid-device-uint32_t-emask)      |
 | [**Input & Counter functions**](#universal-input--counter-functions)      |
-| [      ftop_get_distance](#int-ftopgetdistancevoid-device)                |
-| [      ftop_get_resistance](#int-ftopgetresistancevoid-device)            |
-| [      ftop_get_state](#int-ftopgetstatevoid-device)                      |
-| [      ftop_get_temperature](#int-ftopgettemperaturevoid-device)          |
-| [      ftop_get_voltage](#int-ftopgetvoltagevoid-device)                  |
-| [      ftop_zero](#void-ftopzerovoid-device)                              |
+| [      ftop_get_distance](#int-ftop_get_distancevoid-device)                |
+| [      ftop_get_resistance](#int-ftop_get_resistancevoid-device)            |
+| [      ftop_get_state](#int-ftop_get_statevoid-device)                      |
+| [      ftop_get_temperature](#int-ftop_get_temperaturevoid-device)          |
+| [      ftop_get_voltage](#int-ftop_get_voltagevoid-device)                  |
+| [      ftop_zero](#void-ftop_zerovoid-device)                              |
 | [**Output & Servo functions**](#output--servo-functions)                  |
-| [      ftop_get_pwm](#unsigned-int-ftopgetpwmvoid-device)                 |
-| [      ftop_set_brightness](#void-ftopsetbrightnessvoid-device-int-value) |
-| [      ftop_set_pwm](#void-ftopsetpwmvoid-device-int-value)               |
+| [      ftop_get_pwm](#unsigned-int-ftop_get_pwmvoid-device)                 |
+| [      ftop_set_brightness](#void-ftop_set_brightnessvoid-device-int-value) |
+| [      ftop_set_pwm](#void-ftop_set_pwmvoid-device-int-value)               |
 | [**Motor & Encoder functions**](#motor--encoder-functions)                |
-| [      ftop_motor_coast](#void-ftopmotorcoastvoid-device-int-mask)        |
-| [      ftop_motor_get_distance](#int-ftopmotorgetdistancevoid-device)     |
-| [      ftop_motor_isruning](#bool-ftopmotorisrunningvoid-device)          |
-| [      ftop_motor_set_step_counter](#void-ftopmotorsetstepcountervoid-device-void-counter)|
-| [      ftop_motor_set_speed](#void-ftopmotorsetspeedvoid-device-int-speed)|
-| [      ftop_motor_start_distance](#void-ftopmotorstartdistancevoid-device-int-distance-void-device2)|
-| [      ftop_motor_start_speed](#void-ftopmotorstartspeedvoid-device-int-speed)|
-| [      ftop_motor_start_sync_distance](#void-ftopmotorstartsyncdistancevoid-device-int-distance-int-mask)|
-| [      ftop_motor_stop](#void-ftopmotorstopvoid-device)                   |
-| [      ftop_motor_stop_sync](#void-ftopmotorstopsyncvoid-device-int-mask) |
+| [      ftop_motor_coast](#void-ftop_motor_coastvoid-device-int-mask)        |
+| [      ftop_motor_get_distance](#int-ftop_motor_get_distancevoid-device)     |
+| [      ftop_motor_isruning](#bool-ftop_motor_isrunningvoid-device)          |
+| [      ftop_motor_set_step_counter](#void-ftop_motor_set_step_countervoid-device-void-counter)|
+| [      ftop_motor_set_speed](#void-ftop_motor_set_speedvoid-device-int-speed)|
+| [      ftop_motor_start_distance](#void-ftop_motor_start_distancevoid-device-int-distance-void-device2)|
+| [      ftop_motor_start_speed](#void-ftop_motor_start_speedvoid-device-int-speed)|
+| [      ftop_motor_start_sync_distance](#void-ftop_motor_start_sync_distancevoid-device-int-distance-int-mask)|
+| [      ftop_motor_stop](#void-ftop_motor_stopvoid-device)                   |
+| [      ftop_motor_stop_sync](#void-ftop_motor_stop_syncvoid-device-int-mask) |
 
 
 
